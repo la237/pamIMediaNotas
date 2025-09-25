@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
-    android:background="#F3CCFF"
+    android:background="@color/black"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
@@ -14,16 +14,15 @@
       android:background="#C0F0F0"
       android:gravity="center"
       android:hint="Nota 1"
-      android:textColorHint="@color/white"
+      android:textColorHint="#3E3B3B"
       android:inputType="number"
       android:maxLength="2"
       android:padding="20dp"
-      android:text=" "
       app:layout_constraintTop_toTopOf="parent"
       app:layout_constraintStart_toStartOf="parent"
       android:layout_marginTop="50dp"
       android:layout_marginStart="50dp"
-      app:layout_marginStart="50dp">
+      >
 
   </EditText>
 
@@ -36,8 +35,7 @@
       android:inputType="number"
       android:maxLength="2"
       android:padding="20dp"
-      android:textColorHint="@color/black"
-      android:text=" "
+      android:textColorHint="#3E3B3B"
       app:layout_constraintTop_toTopOf="parent"
       app:layout_constraintEnd_toEndOf="parent"
       android:layout_marginTop="50dp"
@@ -56,8 +54,7 @@
       android:inputType="number"
       android:maxLength="2"
       android:padding="20dp"
-      android:textColorHint="@color/black"
-      android:text=" "
+      android:textColorHint="#3E3B3B"
       app:layout_constraintStart_toStartOf="parent"
       app:layout_constraintTop_toBottomOf="@+id/nota1"
       android:layout_marginTop="50dp"
@@ -75,8 +72,7 @@
       android:inputType="number"
       android:maxLength="2"
       android:padding="20dp"
-      android:textColorHint="@color/black"
-      android:text=" "
+      android:textColorHint="#3E3B3B"
       app:layout_constraintEnd_toEndOf="parent"
       app:layout_constraintTop_toBottomOf="@+id/nota2"
       android:layout_marginTop="50dp"
@@ -89,14 +85,13 @@
   <EditText android:id="@+id/numerofaltas"
       android:layout_width="wrap_content"
       android:layout_height="wrap_content"
-      android:background="#DF5AF2"
+      android:background="#C0F0EC"
       android:gravity="center"
       android:hint="Número de faltas"
       android:inputType="number"
       android:maxLength="2"
       android:padding="20dp"
-      android:textColorHint="@color/black"
-      android:text=" "
+      android:textColorHint="#3E3B3B"
       app:layout_constraintEnd_toEndOf="parent"
       app:layout_constraintStart_toStartOf="parent"
       app:layout_constraintTop_toBottomOf="@+id/nota3"
@@ -104,13 +99,13 @@
       >
 
   </EditText>
-  
-  
+
+
   <Button android:id="@+id/btn_calcular"
       android:layout_width="match_parent"
       android:layout_height="wrap_content"
-      android:layout_below="@+id/numeroFaltas"
-      android:backgroundTint="#573B3B"
+      android:layout_below="@+id/numerofaltas"
+      android:backgroundTint="#FF1212"
       android:padding="20dp"
       android:text="Calcular"
       android:textAllCaps="false"
@@ -133,6 +128,7 @@
       android:text="Aluno foi APROVADO!!"
       android:textStyle="bold"
       android:textSize="20sp"
+      android:textColor="@color/white"
       app:layout_constraintEnd_toEndOf="parent"
       app:layout_constraintStart_toStartOf="parent"
       android:layout_marginTop="50dp"
